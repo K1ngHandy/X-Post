@@ -159,6 +159,9 @@ ENV/
 env.bak/
 venv.bak/
 
+# Social media API credentials
+/credentials/social_credentials.yml
+
 # Conda environments
 conda-meta/
 
